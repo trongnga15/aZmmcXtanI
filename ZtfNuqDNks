@@ -1,0 +1,18 @@
+```python
+import random
+
+favorite_fruits = ["apple", "banana", "orange", "strawberry", "watermelon"]
+
+random_fruit = random.choice(favorite_fruits)
+
+if random_fruit == "apple":
+    print("I love apples!")
+elif random_fruit == "banana":
+    print("Bananas are a great source of potassium.")
+elif random_fruit == "orange":
+    print("Oranges are packed with Vitamin C.")
+elif random_fruit == "strawberry":
+    print("Strawberries are delicious in smoothies.")
+else:
+    print("Watermelon is a refreshing summer snack.")
+```
